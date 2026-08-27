@@ -1,0 +1,6 @@
+{
+  "name": "I.C. Luz Agropecuária",
+  "description": "Consultoria especializada em crédito rural, regularização fundiária e consultoria agronômica no Maranhão.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
